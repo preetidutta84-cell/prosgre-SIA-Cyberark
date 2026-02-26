@@ -1,0 +1,42 @@
+{
+  "tenant_id": "YOUR_TENANT_ID",
+  "client_id": "svc_automation@cyberark.cloud.YOUR_TENANT_ID",
+  "client_secret": "SET_VIA_ENV_CYBERARK_CLIENT_SECRET",
+
+  "databases": [
+    {
+      "db_host": "postgres-prod-01.example.com",
+      "db_port": 5432,
+      "db_name": "app_production",
+      "db_username": "cyberark_svc",
+      "db_password": "",
+      "odbc_dsn_name": "PostgreSQL_Prod_AppDB",
+      "description": "Production Application Database"
+    },
+    {
+      "db_host": "postgres-prod-02.example.com",
+      "db_port": 5432,
+      "db_name": "analytics_production",
+      "db_username": "cyberark_analytics",
+      "db_password": "",
+      "odbc_dsn_name": "PostgreSQL_Prod_Analytics",
+      "description": "Production Analytics Database"
+    }
+  ],
+
+  "safe_name": "DB_PostgreSQL_Prod",
+  "platform_id": "PostgreSQL",
+  "cpm_name": "PasswordManager",
+
+  "odbc_driver": "PostgreSQL Unicode(x64)",
+  "odbc_ssl_mode": "require",
+
+  "sia_policy_name": "PostgreSQL-DB-Access",
+  "sia_allowed_groups": ["DBA-Team", "DevOps-Team"],
+  "sia_max_session_duration": "4h",
+  "sia_require_mfa": true,
+  "sia_record_session": true,
+
+  "rotation_interval_days": 30,
+  "rotation_enabled": true
+}

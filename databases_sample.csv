@@ -1,0 +1,4 @@
+db_host,db_port,db_name,db_username,db_password,odbc_dsn_name,description
+postgres-prod-01.example.com,5432,app_production,cyberark_svc,Y0urStr0ngP@ss1,PostgreSQL_Prod_AppDB,Production Application Database
+postgres-prod-02.example.com,5432,analytics_production,cyberark_analytics,Y0urStr0ngP@ss2,PostgreSQL_Prod_Analytics,Production Analytics Database
+postgres-staging-01.example.com,5432,app_staging,cyberark_svc,Y0urStr0ngP@ss3,PostgreSQL_Staging_AppDB,Staging Application Database
